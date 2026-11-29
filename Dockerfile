@@ -1,6 +1,7 @@
 FROM denoland/deno:alpine AS build
 WORKDIR /app
-COPY deno.json switch-stats.ts vlan-transform.ts ./
+COPY deno.json ./
+COPY *.ts ./
 RUN deno compile --allow-net --allow-read --allow-env -o switch-stats switch-stats.ts
 RUN deno compile --allow-net --allow-read --allow-env --allow-write -o vlan-transform vlan-transform.ts
 

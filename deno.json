@@ -3,6 +3,7 @@
     "cmd-ts": "npm:cmd-ts@0.13.0",
     "@std/yaml": "jsr:@std/yaml@1",
     "arktype": "npm:arktype",
-    "@adviser/cement": "jsr:@adviser/cement"
+    "@adviser/cement": "jsr:@adviser/cement",
+    "ssh2": "jsr:@ein/ssh2-ts@1.5.0"
   }
 }
